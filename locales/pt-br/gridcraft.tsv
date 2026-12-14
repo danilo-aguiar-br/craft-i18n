@@ -435,3 +435,47 @@
 	Visible sheets	Planilhas visíveis
 	Windows of active workbook	Janelas da pasta de trabalho ativa
 	p Value:	Probabilidade p:
+
+# Regional input, analysis, formatting and worksheet commands
+	{count} cell(s) found	Células encontradas: {count}
+	All done. We made {count} replacements.	Substituições feitas: {count}.
+	Bin Range (blank for automatic bins):	Intervalo das classes (deixe em branco para definir automaticamente):
+	Bottom 10 Items	10 menores valores
+	Bottom 10%	10% menores
+	By changing cell:	Alterando a célula:
+	Column widths	Larguras das colunas
+	CSV (Comma delimited)	CSV (texto delimitado)
+	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (*.csv)
+	Exponential Smoothing	Suavização exponencial
+	Format only top or bottom ranked values	Formatar apenas os maiores ou menores valores
+	Goal Seek…	Atingir Meta…
+	Headings	Cabeçalhos
+	Hypothesized Mean Difference:	Diferença hipotética entre as médias:
+	Insert New Equation...	Inserir Nova Equação...
+	Location Range:	Intervalo de destino
+	Merge Across	Mesclar por linha
+	Save the active sheet as comma-separated text.	Salvar a planilha ativa como texto delimitado.
+	Scope (Workbook or sheet name):	Escopo (Workbook para a pasta de trabalho ou nome da planilha):
+	Seasonality (auto, 0 for none, or a season length):	Sazonalidade (auto para detectar, 0 para desativar ou duração do ciclo):
+	Sort On	Critério de classificação
+	t-Test: Paired Two Sample for Means	Teste t para médias de duas amostras pareadas
+	Top 10 Items	10 maiores valores
+	Top 10%	10% maiores
+	Weekday	Dia útil
+	What-If Analysis	Análise de Hipóteses
+
+# Compact title bar and chart export
+	AutoSave	Salvamento Automático
+	AutoSave: save after every change (workbooks saved to a file)	Salvamento automático: salvar após cada alteração (pastas de trabalho salvas em um arquivo)
+	Calculate Now	Calcular Agora
+	Chart (.svg)	Gráfico (.svg)
+	Dark Mode	Modo Escuro
+	Display theme	Tema de exibição
+	Home	Página Inicial
+	More commands	Mais comandos
+	Restore Down	Restaurar
+	Save the selected chart or the only chart on the active sheet.	Salve o gráfico selecionado ou o único gráfico da planilha ativa.
+	Search commands	Pesquisar comandos
+	Share: export or save a copy	Compartilhar: exportar ou salvar uma cópia
+	Sort A to Z	Classificar de A a Z
+	Undo list	Lista de desfazer
