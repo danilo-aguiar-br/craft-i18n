@@ -86,7 +86,10 @@ context <TAB> English source text  one row per Draft, written exactly as in the 
 - `#` lines and empty lines are ignored. Two columns, escaped as in the catalog.
 - CI fails a row that names no row of its catalog, or that is listed twice.
 - An app's Drafts appear in Weblate only after its [cutover](integration.md). Until then,
-  review them in the repository. Weblate shows exported Drafts as "Needs editing".
+  review them in the repository. When a Reviewer accepts a translation there, remove its
+  context and source row from `drafts/<locale>/<catalog>.tsv` in the same PR. Keep the
+  translation in `locales/`, with any wording changes the Reviewer accepted.
+- Weblate shows exported Drafts as "Needs editing".
   When a Reviewer accepts one, the next sync PR takes it off the list and updates its wording
   if the Reviewer changed it. If the row changed on `main` after the export, it stays listed,
   and Weblate shows the new wording as "Needs editing".
