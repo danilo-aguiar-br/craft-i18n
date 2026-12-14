@@ -41,6 +41,7 @@
 	Evolutionary: a genetic search for models that aren't smooth; every variable cell needs bounds.
 	Example (what Check, Run and Debug use here):
 	Exponential Smoothing
+	Format Chart Area
 	Format only top or bottom ranked values
 	Formula Builder
 	Formula result =
