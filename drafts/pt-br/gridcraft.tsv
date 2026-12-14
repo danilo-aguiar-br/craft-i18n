@@ -3,13 +3,18 @@
 	A Date Occurring
 	A Date Occurring…
 	A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft.
+	Add Step
 	All Borders
 	All done. We made {count} replacements.
 	And:
+	Arrange All
+	Arrange\nAll
 	AutoSave
 	AutoSave: save after every change (workbooks saved to a file)
 	Automation in this workbook. GridCraft runs its own scripts; a file's VBA project is preserved but not executed.
 	Available for column, bar, line, area and compatible combo charts.
+	Banded Columns
+	Banded Rows
 	Between:
 	Between…
 	Bin Range (blank for automatic bins):
@@ -25,6 +30,9 @@
 	Calculate Now
 	Can't Undo
 	Chart (.svg)
+	Check
+	Check for Updates…
+	Check for\nUpdates…
 	Check shows on the grid what the macro reads and writes. Click a step's gutter to set a breakpoint.
 	Column widths
 	Confidence Level for Mean (%), blank for none:
@@ -33,6 +41,7 @@
 	Criteria range (optional):
 	Dark Mode
 	Delete columns
+	Display options for this worksheet
 	Display theme
 	Distribution:
 	Duplicate Values…
@@ -41,6 +50,7 @@
 	Evolutionary: a genetic search for models that aren't smooth; every variable cell needs bounds.
 	Example (what Check, Run and Debug use here):
 	Exponential Smoothing
+	First Column
 	Format Chart Area
 	Format only top or bottom ranked values
 	Formula Builder
@@ -48,10 +58,15 @@
 	From:
 	Goal Seek…
 	Grab bag
+	Gradebook
+	Header Row
 	Hex
 	Highlight Cells Rules
+	Household Budget
 	Hypothesized Mean Difference:
+	Import from Clipboard
 	In steps of:
+	Inputs
 	Insert New Equation...
 	Insert columns
 	Inside Borders
@@ -61,6 +76,7 @@
 	Keep the changes the macro has made so far? They are one undo step either way.
 	Labels in first row and first column
 	Lambda:
+	Last Column
 	Leave it empty when no step uses Output. A token such as Input.right keeps it beside the data.
 	Left Border
 	Left column
@@ -74,6 +90,7 @@
 	Needs Simplex LP or GRG Nonlinear, a Max or Min objective and no integer constraints.
 	Needs an optimal or converged solution: Solver stopped before reaching one.
 	New range for the table:
+	New\nWindow
 	No Border
 	No contributor data was built into this copy.
 	No model credits were built into this copy.
@@ -84,21 +101,26 @@
 	Number of trials:
 	Other separator:
 	Outside Borders
+	Paste Name
 	Paste at:
 	Period:
 	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).
+	Quarterly Sales Dashboard
 	Random Seed (blank for a new sequence):
 	Read Only
 	Reading direction
 	Repeating each number (times):
 	Repeating each sequence (times):
 	Require Bounds on Variables
+	Resize Table
+	Resize\nTable
 	Restore Down
 	Return to the original worksheet to insert this picture, or cancel and choose another cell.
 	Right Border
 	Right column
 	Row height (points):
 	Rows per sample:
+	Run to Here
 	Sampling Method:
 	Save the active sheet as comma-separated text.
 	Save the selected chart or the only chart on the active sheet.
@@ -119,8 +141,11 @@
 	Split tabs
 	Standard Colors
 	Standard deviation:
+	Step
 	Summary columns to right of detail
 	Summary rows below detail
+	Switch Windows
+	Switch\nWindows
 	Text copied in another program is pasted only as text: choose All or All except borders and no operation, and leave Skip blanks, Transpose and Paste Link off.
 	Text that Contains
 	Text that Contains…
@@ -138,6 +163,8 @@
 	Top and Thick Bottom Border
 	Top row
 	Top/Bottom Rules
+	Total Row
+	Two-sided
 	Undo list
 	Unique rows only
 	Value and Probability Input Range:
