@@ -170,12 +170,12 @@
 	Data Labels	Rótulos de Dados
 	Enabled	Ativada
 	Every cell must hold something	Toda célula deve ter algum conteúdo
-	Evolutionary	Evolutionary
-	Evolutionary: a genetic search for models that aren't smooth; every variable cell needs bounds.	Evolutionary: uma busca genética para modelos que não são suaves; toda célula variável precisa de limites.
+	Evolutionary	Evolutivo
+	Evolutionary: a genetic search for models that aren't smooth; every variable cell needs bounds.	Evolutivo: busca genética para modelos não suaves. Cada célula variável precisa de limites.
 	First row holds column names	A primeira linha contém os nomes das colunas
 	Grab bag	Misturado
 	GRG Nonlinear: a local optimum of a smooth model, from the current values.	GRG Não Linear: um ótimo local de um modelo suave, a partir dos valores atuais.
-	Integer Optimality (%):	Otimização de Números Inteiros (%):
+	Integer Optimality (%):	Tolerância de otimalidade inteira (%):
 	Limits	Limites
 	Load/Save	Carregar/Salvar
 	Max Evaluations:	Máx. de Avaliações:
@@ -211,7 +211,7 @@
 	Reading direction	Direção da leitura
 	Split tabs	Dividir guias
 	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	Bloquear células ou ocultar fórmulas não tem efeito até você proteger a planilha (Revisão › Proteger Planilha).
-	Text copied in another program is pasted only as text: choose All or All except borders and no operation, and leave Skip blanks, Transpose and Paste Link off.	O texto copiado em outro programa só é colado como texto: escolha Tudo ou Tudo, exceto bor [... omitted end of long line]
+	Text copied in another program is pasted only as text: choose All or All except borders and no operation, and leave Skip blanks, Transpose and Paste Link off.	O texto copiado em outro programa só é colado como texto: escolha Tudo ou Tudo, exceto bordas, e nenhuma operação, e deixe Ignorar em branco, Transpor e Colar Vínculo desligados.
 	There's a problem with this formula: {error}	Há um problema com esta fórmula: {error}
 	unexpected {token}	{token} inesperado
 	unexpected character {token}	caractere {token} inesperado
@@ -309,7 +309,7 @@
 	Stock	Ações
 	Treemap	Mapa de Árvore
 	Sunburst	Explosão Solar
-	Box & Whisker	Caixa e Caixa Estreita
+	Box & Whisker	Diagrama de caixa e bigodes
 	PivotTable Fields	Campos da Tabela Dinâmica
 	Choose fields to add to report:	Escolha os campos para adicionar ao relatório:
 	Use a field's menu to move it between areas:	Use o menu de um campo para movê-lo entre as áreas:
@@ -381,3 +381,57 @@
 	Top and Bottom Border	Bordas Superior e Inferior
 	Top and Double Bottom Border	Borda Superior e Borda Inferior Dupla
 	Top and Thick Bottom Border	Borda Superior e Borda Inferior Espessa
+
+# Dialog fields, accessibility and display options
+	And:	E:
+	Between:	Entre:
+	Bottom row	Linha inferior
+	Confidence Level for Mean (%), blank for none:	Nível de confiança para a média (%), opcional:
+	Constraint Operator	Operador de restrição
+	Copy to:	Copiar para:
+	Criteria range (optional):	Intervalo de critérios (opcional):
+	Delete columns	Excluir colunas
+	Distribution:	Distribuição:
+	Formula result =	Resultado da fórmula =
+	From:	De:
+	In steps of:	Em incrementos de:
+	Insert columns	Inserir colunas
+	Inverse	Inversa
+	Labels in first row and first column	Rótulos na primeira linha e na primeira coluna
+	Lambda:	Lambda:
+	Left column	Coluna esquerda
+	List range:	Intervalo da lista:
+	Mean:	Média:
+	Named ranges and recent references	Intervalos nomeados e referências recentes
+	New range for the table:	Novo intervalo da tabela:
+	Number of Random Numbers:	Número de valores aleatórios:
+	Number of Samples:	Número de amostras:
+	Number of Variables:	Número de variáveis:
+	Number of trials:	Número de tentativas:
+	Other separator:	Outro separador:
+	Paste at:	Colar em:
+	Period:	Período:
+	Random Seed (blank for a new sequence):	Semente aleatória (deixe em branco para gerar outra sequência):
+	Read Only	Somente leitura
+	Repeating each number (times):	Repetições de cada número:
+	Repeating each sequence (times):	Repetições de cada sequência:
+	Right column	Coluna direita
+	Row height (points):	Altura da linha (pontos):
+	Rows per sample:	Linhas por amostra:
+	Sampling Method:	Método de amostragem:
+	Select locked cells	Selecionar células bloqueadas
+	Select unlocked cells	Selecionar células desbloqueadas
+	Separator	Separador
+	Show page breaks	Mostrar quebras de página
+	Standard deviation:	Desvio padrão:
+	Summary columns to right of detail	Colunas de resumo à direita dos detalhes
+	Summary rows below detail	Linhas de resumo abaixo dos detalhes
+	This function takes no arguments.	Esta função não aceita argumentos.
+	Top row	Linha superior
+	Unique rows only	Somente linhas exclusivas
+	Value and Probability Input Range:	Intervalo de entrada de valores e probabilidades:
+	Variable 1 Variance (known):	Variância da variável 1 (conhecida):
+	Variable 2 Variance (known):	Variância da variável 2 (conhecida):
+	Visible sheets	Planilhas visíveis
+	Windows of active workbook	Janelas da pasta de trabalho ativa
+	p Value:	Probabilidade p:
