@@ -509,3 +509,11 @@
 	Switch\nWindows	Alternar\nJanelas
 	Total Row	Linha de totais
 	Two-sided	Frente e verso
+
+# Save changes and select chart data
+	Chart data range:	Intervalo de dados do gráfico:
+	Do you want to save the changes you made to {title}?	Deseja salvar as alterações feitas em {title}?
+	Horizontal (Category) Axis Labels:	Rótulos do Eixo Horizontal (Categorias):
+	Save Changes?	Salvar Alterações?
+	Save a copy as .{format}	Salvar uma cópia como .{format}
+	this workbook	esta pasta de trabalho

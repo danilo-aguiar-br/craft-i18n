@@ -30,6 +30,7 @@
 	Calculate Now
 	Can't Undo
 	Chart (.svg)
+	Chart data range:
 	Check
 	Check for Updates…
 	Check for\nUpdates…
@@ -44,6 +45,7 @@
 	Display options for this worksheet
 	Display theme
 	Distribution:
+	Do you want to save the changes you made to {title}?
 	Duplicate Values…
 	Equal To…
 	Evolutionary
@@ -62,6 +64,7 @@
 	Header Row
 	Hex
 	Highlight Cells Rules
+	Horizontal (Category) Axis Labels:
 	Household Budget
 	Hypothesized Mean Difference:
 	Import from Clipboard
@@ -122,6 +125,8 @@
 	Rows per sample:
 	Run to Here
 	Sampling Method:
+	Save Changes?
+	Save a copy as .{format}
 	Save the active sheet as comma-separated text.
 	Save the selected chart or the only chart on the active sheet.
 	Scope (Workbook or sheet name):
@@ -178,4 +183,5 @@
 	array constants may only contain constants, found {token}
 	p Value:
 	t-Test: Paired Two Sample for Means
+	this workbook
 	{count} cell(s) found
